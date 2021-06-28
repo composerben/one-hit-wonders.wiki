@@ -15,10 +15,10 @@
 * All users can view kits
 * Each kit has a display page with the playable audio files of all the samples
 
-# 5. Collections
-* Logged in users can create, edit, delete a collection
-* Logged out users can't view user collections
-* Logged in users can add and remove kits to and from a collection
+# 5. Favorites
+* Logged in users can create, edit, delete a "favorites" list
+* Logged out users can't view user favorites
+* Logged in users can add and remove samples to and from their favorites
 
 # 6. Reviews
 * Logged in users can review kits
@@ -27,5 +27,4 @@
 
 # 7. Bonus Features
 * Downloadable kits 
-* Like a kit (auto-adds to a "favorites" collection?)
 * Search kits by genre
