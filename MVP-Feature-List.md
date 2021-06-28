@@ -15,6 +15,9 @@
 * All users can view kits
 * Each kit has a display page with the playable audio files of all the samples
 
+# 5. Musical Typing
+* All users can select from dropdowns of various drum types and test the samples live on the keyboard
+
 # 5. Favorites
 * Logged in users can create, edit, delete a "favorites" list
 * Logged out users can't view user favorites
