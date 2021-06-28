@@ -2,8 +2,8 @@
 * Users can sign up, log in, and log out
 * Users can use a demo log in to try the site
 * Users must log in to use certain features (adding samples, leaving reviews, etc.)
-* Logged in users are directed to their profile page which displays their collections and kits
-  * If there are no collections or kits on the profile, users will see a button prompting them to add one
+* Logged in users are directed to their profile page which displays their kits
+  * If there are no kits on the profile, users will see a button prompting them to add one
 * Logged out users can view kits/reviews as well as play the drum kit
 
 # 2. Hosting on Heroku
