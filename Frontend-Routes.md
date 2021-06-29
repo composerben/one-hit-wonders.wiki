@@ -1,6 +1,6 @@
 # User-facing routes
 
-#```/```
+# ```/```
 ### Splash page
 This page displays a summary of the site, encouraging users to click links and browse
 
@@ -24,7 +24,7 @@ This page displays a users kits and their "favorites" collection.
 * ```POST /users/:id/kits```
 * ```POST /users/:id/favorites```
 
-# ```/users/:id/kits/:id
+# ```/users/:id/kits/:id```
 ### Individual kit pages
 This page displays the samples associated with a given kit, as well as user reviews of the kit
 
