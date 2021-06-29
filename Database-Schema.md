@@ -16,7 +16,7 @@
 | Column name   |   data type   |    details        |
 |:-------------:|:-------------:|:-----------------:|
 |       id      | int           | PK, not null      |
-| name          | string        | not null          |
+| name          | string        | not null, unique  |
 
 
 ## Drum Types
