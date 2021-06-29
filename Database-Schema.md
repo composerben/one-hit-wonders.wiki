@@ -8,7 +8,7 @@
 | username      | string        | not null, unique  |
 |hashedPassword | string        | not null          |
 | email         | string        | not null, unique  |
-| profile_img_url | string      | not null          |
+| profile_img_url | string      |                   |
 
 
 ## Genres
