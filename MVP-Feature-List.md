@@ -18,16 +18,9 @@
 # 5. Musical Typing
 * All users can select from dropdowns of various drum types and test the samples live on the keyboard
 
-# 5. Favorites
-* Logged in users can create, edit, delete a "favorites" list
-* Logged out users can't view user favorites
-* Logged in users can add and remove samples to and from their favorites
-
-# 6. Reviews
-* Logged in users can review kits
-* All users can view reviews
-* Logged in users can edit / delete their reviews
 
 # 7. Bonus Features
 * Downloadable kits 
 * Search kits by genre
+* Favorites
+* Reviews
