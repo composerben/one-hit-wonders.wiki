@@ -29,6 +29,8 @@ This page displays a users kits and their "favorites" collection.
 This page displays the samples associated with a given kit, as well as user reviews of the kit
 
 * ```GET /users/:id/kits/:id```
+* ```GET /kits/:id/reviews```
+* ```POST /kits/:id/reviews```
 * ```PUT /users/:id/kits/:id```
 * ```DELETE /users/:id/kits/:id```
 
