@@ -44,6 +44,7 @@
 | name          | string        | not null          |
 | user_id       | int           | not null, FK      |
 | genre_id      | int           | not null, FK      |
+| cover_img_url | string        | not null          |
 * ```user_id``` references ```users``` table
 * ```genre_id``` references ```genres``` table
 
