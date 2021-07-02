@@ -24,15 +24,15 @@ This page displays a users kits and their "favorites" collection.
 * ```POST /users/:id/kits```
 * ```POST /users/:id/favorites```
 
-# ```/users/:id/kits/:id```
+# ```/kits/:id```
 ### Individual kit pages
 This page displays the samples associated with a given kit, as well as user reviews of the kit
 
-* ```GET /users/:id/kits/:id```
+* ```GET /kits/:id```
 * ```GET /kits/:id/reviews```
 * ```POST /kits/:id/reviews```
-* ```PUT /users/:id/kits/:id```
-* ```DELETE /users/:id/kits/:id```
+* ```PUT /kits/:id```
+* ```DELETE kits/:id```
 
 # ```/kits```
 ### Kits list
