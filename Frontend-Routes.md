@@ -41,12 +41,12 @@ This page lists all the kits from all the users on the site
 
 * ```GET /kits```
 
-# ```/kits/new```
+# ```/new-kit```
 ### New kit form
 This page renders a form where a logged-in user can create a new kit
 
-* ```GET /kits/new```
-* ```POST /users/:id/kits```
+* ```GET /new-kit```
+* ```POST /kits```
 
 # ```/hit-stuff```
 ### Drum kit player
