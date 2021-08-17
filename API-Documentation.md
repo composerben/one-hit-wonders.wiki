@@ -19,7 +19,7 @@
 * ```DELETE /samples/:id```
     * Deletes a drum sample from a kit
 
-    
+# **Future Content**
 ## Reviews
 * ```GET /api/reviews/kits/:id```
     * Gets reviews for a given kit
