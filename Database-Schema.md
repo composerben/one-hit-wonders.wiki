@@ -1,4 +1,4 @@
-# Database Schema
+**# Database Schema**
 
 ## Users
 
@@ -52,7 +52,7 @@
 * ```kit_id``` references ```kits``` table
 
 
-#Future Content
+# **Future Content**
 
 ## Reviews
 
